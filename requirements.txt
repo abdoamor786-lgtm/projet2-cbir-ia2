@@ -1,0 +1,13 @@
+opencv-python
+scikit-image
+mahotas
+bitdesc
+scikit-learn
+numpy
+scipy
+joblib
+matplotlib
+seaborn
+streamlit
+Pillow
+pandas
